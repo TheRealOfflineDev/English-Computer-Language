@@ -1,0 +1,54 @@
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.hypothesis/
+.mypy_cache/
+.pyre/
+.pyright/
+.ruff_cache/
+.tox/
+.nox/
+
+# Local Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Built Python packages
+*.egg
+*.egg-info/
+wheels/
+pip-wheel-metadata/
+
+# Build and packaging output
+build/
+dist/
+
+# Generated application icons (created by ecl_icon.py from the source artwork)
+ecl.ico
+ecl-logo.png
+
+# Local configuration and ECL runtime state
+.env
+.env.*
+*.env
+!.env.example
+!.env.*.example
+!*.env.example
+runtime.json
+*.log
+
+# Editor and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo

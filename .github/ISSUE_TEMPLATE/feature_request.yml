@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest an ECL language or runtime improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem should this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Include an ECL syntax example if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: security
+    attributes:
+      label: Security or compatibility considerations
+      description: Note filesystem, networking, subprocess, Python, and platform effects when relevant.

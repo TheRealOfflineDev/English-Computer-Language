@@ -1,0 +1,32 @@
+name: Bug report
+description: Report a reproducible ECL issue
+labels: [bug]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Explain what you expected and what actually happened.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include a small ECL program or exact command (remove secrets and private data).
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: ECL/Python version and operating system
+      placeholder: ECL 0.1.0, Python 3.12, Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error output or logs
+      description: Remove secrets, tokens, and personal paths before posting.
+      render: text
