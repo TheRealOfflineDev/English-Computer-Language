@@ -3,6 +3,8 @@
 ECL is a small interpreted language with readable English instructions, a hand-written lexer/expression parser, an indentation-aware statement parser, and a tree-walking interpreter. ECL source is interpreted directly; it is never translated to Python or passed to Python `eval()`/`exec()`.
 
 > **Project status:** early-stage source release. The language and control-panel APIs may change. This repository does not publish a signed Windows executable.
+>
+# Please see the end of the readme
 
 ## Repository layout
 
@@ -95,3 +97,8 @@ Dependencies are declared in `requirements.txt`; build-only PyInstaller is isola
 ## License
 
 Apchche 2.0 Licence more at LICENCE file
+
+##NOTE:
+
+Releases are currently under maintenance because some bugs
+to use ECL you must download the 'Source code' and build it yourself.
